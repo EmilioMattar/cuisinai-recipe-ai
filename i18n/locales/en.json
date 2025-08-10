@@ -1,0 +1,87 @@
+{
+  "header": {
+    "tagline": "Reduce food waste and discover delicious meals with the ingredients you already have.",
+    "changeLanguage": "Change Language"
+  },
+  "howItWorks": {
+    "title": "Your Personal AI Chef in 3 Steps",
+    "step1_title": "1. Set Your Preferences",
+    "step1_desc": "Specify servings, diet, and any food sensitivities to ensure your recipes are perfect for you.",
+    "step2_title": "2. Add Ingredients",
+    "step2_desc": "List items you have on hand. For inspiration, leave it blank and hit 'Inspire Me!'",
+    "step3_title": "3. Get AI Recipes",
+    "step3_desc": "Our AI chef instantly crafts unique recipes complete with photos and instructions, just for you."
+  },
+  "input": {
+    "step1_title": "Preferences",
+    "diet": "Diet",
+    "diet_none": "No Restrictions",
+    "diet_vegetarian": "Vegetarian",
+    "diet_vegan": "Vegan",
+    "servings": "Number of Servings",
+    "sensitivities": "Sensitivities / Allergies (Optional)",
+    "sensitivities_placeholder": "e.g., Peanuts, Gluten",
+    "add": "Add",
+    "step2_title": "Choose a Cuisine",
+    "step3_title": "Add Your Ingredients (Optional)",
+    "ingredients_placeholder": "e.g., Chicken, Tomatoes, Rice",
+    "find_recipes": "Find Recipes With My Ingredients",
+    "inspire_me": "Inspire Me!",
+    "or": "OR",
+    "thinking": "Thinking...",
+    "getting_ideas": "Getting Ideas..."
+  },
+  "cuisine": {
+    "any": "Any Cuisine",
+    "italian": "Italian",
+    "mexican": "Mexican",
+    "chinese": "Chinese",
+    "indian": "Indian",
+    "japanese": "Japanese",
+    "thai": "Thai",
+    "french": "French",
+    "spanish": "Spanish",
+    "greek": "Greek",
+    "mediterranean": "Mediterranean",
+    "american": "American (Modern)",
+    "korean": "Korean",
+    "vietnamese": "Vietnamese",
+    "middle_eastern": "Middle Eastern",
+    "caribbean": "Caribbean"
+  },
+  "recipeList": {
+    "empty_title": "Your Culinary Canvas Awaits",
+    "empty_desc": "Use the panel above to find a recipe, or get inspired with a brand new idea from our AI chef."
+  },
+  "recipeCard": {
+    "prep": "Prep",
+    "cook": "Cook",
+    "serves": "Serves",
+    "ingredients": "Ingredients",
+    "instructions": "Instructions",
+    "read_aloud_aria": "Read instructions aloud",
+    "stop_reading_aria": "Stop reading instructions",
+    "step": "Step {number}",
+    "instructions_for": "Instructions for {recipeName}"
+  },
+  "loader": {
+    "thinking": "CuisinAI is thinking...",
+    "generating": "Generating creative recipes for you."
+  },
+  "error": {
+    "title": "An Error Occurred"
+  },
+  "footer": {
+    "copyright": "© {year} CuisinAI. All rights reserved. Powered by Google Gemini.",
+    "about": "About Us"
+  },
+  "aboutModal": {
+    "title_part1": "About Cuisin",
+    "title_part2": "AI",
+    "p1": "CuisinAI is a smart kitchen assistant designed to spark culinary creativity and reduce food waste. Our mission is to help you discover amazing recipes using the ingredients you already have, turning a nightly question of \"What's for dinner?\" into an exciting culinary adventure.",
+    "p2": "Powered by Google's advanced Gemini API, CuisinAI understands your available ingredients, dietary needs, and preferred cuisines to generate personalized, easy-to-follow recipes in seconds.",
+    "p3": "Whether you're a seasoned chef or just starting out, we believe everyone can cook a great meal. Let CuisinAI be your guide.",
+    "button": "Start Cooking",
+    "close_aria": "Close modal"
+  }
+}

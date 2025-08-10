@@ -1,0 +1,5 @@
+{
+  "name": "CuisinAI - AI-Powered Recipe Finder",
+  "description": "CuisinAI helps users discover new recipes by simply listing the ingredients they have on hand. It uses the Gemini API to understand the ingredients and generate creative, relevant meal ideas.",
+  "requestFramePermissions": []
+}

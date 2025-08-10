@@ -1,0 +1,28 @@
+export const allergenKeys: string[] = [
+  // Major Allergens
+  "Celery",
+  "Gluten",
+  "Crustaceans",
+  "Eggs",
+  "Fish",
+  "Lupin",
+  "Milk",
+  "Dairy",
+  "Molluscs",
+  "Mustard",
+  "TreeNuts",
+  "Peanuts",
+  "Sesame",
+  "Soy",
+  "SulphurDioxide",
+  "Shellfish",
+  "Wheat",
+  // Other Common Sensitivities
+  "Corn",
+  "Nightshades",
+  "Garlic",
+  "Onion",
+  "Avocado",
+  "Citrus",
+  "Yeast",
+];
